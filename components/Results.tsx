@@ -1,0 +1,16 @@
+// import FlipMove from "react-flip-move";
+"use client";
+import Thumbnail from "./Thumbnail";
+import { motion } from "framer-motion";
+
+function Results({ results }) {
+  return (
+    <motion.div className="px-5 my-10 sm:grid md:grid-cols-2 xl:grid-cols-3 2xl:flex flex-wrap justify-center">
+      {results.map((result) => (
+        <Thumbnail key={result.id} result={result} />
+      ))}
+    </motion.div>
+  );
+}
+
+export default Results;
